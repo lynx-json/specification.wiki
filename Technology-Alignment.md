@@ -1,11 +1,11 @@
-Lynx Technology Alignment
+Feature Status by Project
 =================================================
 
-| Feature | Project | Status |
-| ---     | ---     | ---    |
-| *Realm* | Specification |  |
-|         | Lynx Parser   |  |
-|         | Lynx Docs     |  |
+| Feature | Project | Status | Notes |
+| ---     | ---     | ---    | ---   |
+| *Realm* | Specification | ✓ | Stable |
+|         | Lynx Parser   | ✓ | Implemented and unit tested for both content and content type parameter. |
+|         | Lynx Docs     | Added Issue | Realm works well for folder-derived realms. I'm not sure how it's supposed to work for absolute realms or attempts to override the default. In any event, it requires documentation. |
 |         | JSUA Lynx     |  |
 | *Base URI* | Specification |  |
 |            | Lynx Parser   |  |
