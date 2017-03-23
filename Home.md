@@ -1,1 +1,2 @@
-Welcome to the specification wiki!
+Lynx JSON Wiki
+=================================================

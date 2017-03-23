@@ -1,0 +1,137 @@
+Lynx Technology Alignment
+=================================================
+
+| Feature | Project | Status |
+| ---     | ---     | ---    |
+| *Realm* | Specification |  |
+|         | Lynx Parser   |  |
+|         | Lynx Docs     |  |
+|         | JSUA Lynx     |  |
+| *Base URI* | Specification |  |
+|            | Lynx Parser   |  |
+|            | Lynx Docs     |  |
+|            | JSUA Lynx     |  |
+| *Focus* | Specification |  |
+|         | Lynx Parser   |  |
+|         | Lynx Docs     |  |
+|         | JSUA Lynx     |  |
+| *Context* | Specification |  |
+|           | Lynx Parser   |  |
+|           | Lynx Docs     |  |
+|           | JSUA Lynx     |  |
+| *Visibility* | Specification |  |
+|              | Lynx Parser   |  |
+|              | Lynx Docs     |  |
+|              | JSUA Lynx     |  |
+| *Name*       | Specification |  |
+|              | Lynx Parser   |  |
+|              | Lynx Docs     |  |
+|              | JSUA Lynx     |  |
+| *Hints*      | Specification |  |
+|              | Lynx Parser   |  |
+|              | Lynx Docs     |  |
+|              | JSUA Lynx     |  |
+| *Content Hint* | Specification |  |
+|                | Lynx Parser   |  |
+|                | Lynx Docs     |  |
+|                | JSUA Lynx     |  |
+| *Text Hint* | Specification |  |
+|             | Lynx Parser   |  |
+|             | Lynx Docs     |  |
+|             | JSUA Lynx     |  |
+| *Line Hint* | Specification |  |
+|             | Lynx Parser   |  |
+|             | Lynx Docs     |  |
+|             | JSUA Lynx     |  |
+| *Label Hint* | Specification |  |
+|              | Lynx Parser   |  |
+|              | Lynx Docs     |  |
+|              | JSUA Lynx     |  |
+| *Content Hint* | Specification |  |
+|                | Lynx Parser   |  |
+|                | Lynx Docs     |  |
+|                | JSUA Lynx     |  |
+| *Image Hint* | Specification |  |
+|              | Lynx Parser   |  |
+|              | Lynx Docs     |  |
+|              | JSUA Lynx     |  |
+| *Container Hint* | Specification |  |
+|                  | Lynx Parser   |  |
+|                  | Lynx Docs     |  |
+|                  | JSUA Lynx     |  |
+| *Header Hint* | Specification |  |
+|               | Lynx Parser   |  |
+|               | Lynx Docs     |  |
+|               | JSUA Lynx     |  |
+| *Complement Hint* | Specification |  |
+|                   | Lynx Parser   |  |
+|                   | Lynx Docs     |  |
+|                   | JSUA Lynx     |  |
+| *Group Hint* | Specification |  |
+|              | Lynx Parser   |  |
+|              | Lynx Docs     |  |
+|              | JSUA Lynx     |  |
+| *List Hint* | Specification |  |
+|             | Lynx Parser   |  |
+|             | Lynx Docs     |  |
+|             | JSUA Lynx     |  |
+| *Table Hint* | Specification |  |
+|              | Lynx Parser   |  |
+|              | Lynx Docs     |  |
+|              | JSUA Lynx     |  |
+| *Card Hint* | Specification |  |
+|             | Lynx Parser   |  |
+|             | Lynx Docs     |  |
+|             | JSUA Lynx     |  |
+| *Form Hint* | Specification |  |
+|             | Lynx Parser   |  |
+|             | Lynx Docs     |  |
+|             | JSUA Lynx     |  |
+| *Link Hint* | Specification |  |
+|             | Lynx Parser   |  |
+|             | Lynx Docs     |  |
+|             | JSUA Lynx     |  |
+| *Submit Hint* | Specification |  |
+|               | Lynx Parser   |  |
+|               | Lynx Docs     |  |
+|               | JSUA Lynx     |  |
+| *Children* | Specification |  |
+|            | Lynx Parser   |  |
+|            | Lynx Docs     |  |
+|            | JSUA Lynx     |  |
+| *Labeled By* | Specification |  |
+|              | Lynx Parser   |  |
+|              | Lynx Docs     |  |
+|              | JSUA Lynx     |  |
+| *Input*    | Specification |  |
+|            | Lynx Parser   |  |
+|            | Lynx Docs     |  |
+|            | JSUA Lynx     |  |
+| *Validation* | Specification |  |
+|              | Lynx Parser   |  |
+|              | Lynx Docs     |  |
+|              | JSUA Lynx     |  |
+| *Validation: Required* | Specification |  |
+|                        | Lynx Parser   |  |
+|                        | Lynx Docs     |  |
+|                        | JSUA Lynx     |  |
+| *Validation: Text*     | Specification |  |
+|                        | Lynx Parser   |  |
+|                        | Lynx Docs     |  |
+|                        | JSUA Lynx     |  |
+| *Validation: Number*   | Specification |  |
+|                        | Lynx Parser   |  |
+|                        | Lynx Docs     |  |
+|                        | JSUA Lynx     |  |
+| *Validation: Content*  | Specification |  |
+|                        | Lynx Parser   |  |
+|                        | Lynx Docs     |  |
+|                        | JSUA Lynx     |  |
+| *Submitter* | Specification |  |
+|             | Lynx Parser   |  |
+|             | Lynx Docs     |  |
+|             | JSUA Lynx     |  |
+| *Data Properties* | Specification |  |
+|                   | Lynx Parser   |  |
+|                   | Lynx Docs     |  |
+|                   | JSUA Lynx     |  |
