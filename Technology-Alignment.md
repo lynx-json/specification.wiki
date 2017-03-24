@@ -11,13 +11,13 @@ Feature Status by Project
 |            | Lynx Parser   | ✓ | Implemented and unit tested for both inline and media-type parameter. |
 |            | Lynx Docs     | Pending Issue | Base is included in the value when expanding a document-level value. |
 |            | JSUA Lynx     |  |
-| *Focus* | Specification |  |
-|         | Lynx Parser   |  |
-|         | Lynx Docs     |  |
-|         | JSUA Lynx     |  |
-| *Context* | Specification |  |
-|           | Lynx Parser   |  |
-|           | Lynx Docs     |  |
+| *Focus* | Specification | ✓ | Documented |
+|         | Lynx Parser   |  | Not Implemented |
+|         | Lynx Docs     |  | Not Implemented |
+|         | JSUA Lynx     |  |  |
+| *Context* | Specification | Pending Issue | Not Documented |
+|           | Lynx Parser   | Pending Issue | Not Implemented |
+|           | Lynx Docs     | Pending Issue | Not Implemented |
 |           | JSUA Lynx     |  |
 | *Visibility* | Specification |  |
 |              | Lynx Parser   |  |
