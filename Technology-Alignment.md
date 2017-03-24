@@ -12,40 +12,40 @@ Feature Status by Project
 |            | Lynx Docs     | Pending Issue | Base is included in the value when expanding a document-level value. |
 |            | JSUA Lynx     |  |
 | *Focus* | Specification | ✓ | Documented |
-|         | Lynx Parser   |  | Not Implemented |
-|         | Lynx Docs     |  | Not Implemented |
+|         | Lynx Parser   | Pending Issue | Not Implemented |
+|         | Lynx Docs     | Pending Issue | Not Implemented |
 |         | JSUA Lynx     |  |  |
 | *Context* | Specification | Pending Issue | Not Documented |
 |           | Lynx Parser   | Pending Issue | Not Implemented |
 |           | Lynx Docs     | Pending Issue | Not Implemented |
 |           | JSUA Lynx     |  |
-| *Visibility* | Specification |  |
-|              | Lynx Parser   |  |
-|              | Lynx Docs     |  |
+| *Visibility* | Specification | ✓ | Stable |
+|              | Lynx Parser   | - |
+|              | Lynx Docs     | - |
 |              | JSUA Lynx     |  |
-| *Name*       | Specification |  |
-|              | Lynx Parser   |  |
-|              | Lynx Docs     |  |
+| *Name*       | Specification | ✓ | Stable |
+|              | Lynx Parser   | - |
+|              | Lynx Docs     | - |
 |              | JSUA Lynx     |  |
-| *Hints*      | Specification |  |
-|              | Lynx Parser   |  |
-|              | Lynx Docs     |  |
+| *Hints*      | Specification | ✓ | Stable |
+|              | Lynx Parser   | - |
+|              | Lynx Docs     | - |
 |              | JSUA Lynx     |  |
-| *Content Hint* | Specification |  |
+| *Content Hint* | Specification | Pending Pull Request |
 |                | Lynx Parser   |  |
-|                | Lynx Docs     |  |
+|                | Lynx Docs     | Pending Issue |
 |                | JSUA Lynx     |  |
-| *Text Hint* | Specification |  |
-|             | Lynx Parser   |  |
-|             | Lynx Docs     |  |
+| *Text Hint* | Specification | ✓ | Stable |
+|             | Lynx Parser   | - |
+|             | Lynx Docs     | Pending Issue |
 |             | JSUA Lynx     |  |
-| *Line Hint* | Specification |  |
-|             | Lynx Parser   |  |
-|             | Lynx Docs     |  |
+| *Line Hint* | Specification | ✓ | Stable |
+|             | Lynx Parser   | - |
+|             | Lynx Docs     | - |  |
 |             | JSUA Lynx     |  |
-| *Label Hint* | Specification |  |
+| *Label Hint* | Specification | ? | I recall conversations about restricting `label` to text, but I don't recall where we ended up. It's currently documented as text, container, or content. |
 |              | Lynx Parser   |  |
-|              | Lynx Docs     |  |
+|              | Lynx Docs     | ? | We have a label partial with a text base hint. |
 |              | JSUA Lynx     |  |
 | *Content Hint* | Specification |  |
 |                | Lynx Parser   |  |
