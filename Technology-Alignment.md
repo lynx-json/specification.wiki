@@ -31,9 +31,9 @@ Feature Status by Project
 |              | Lynx Parser   | - |
 |              | Lynx Docs     | - |
 |              | JSUA Lynx     |  |
-| *Content Hint* | Specification | Pending Pull Request |
-|                | Lynx Parser   |  |
-|                | Lynx Docs     | Pending Issue |
+| *Content Hint* | Specification | ✓ | Stable |
+|                | Lynx Parser   | - |
+|                | Lynx Docs     | Pending Issue | Missing partial |
 |                | JSUA Lynx     |  |
 | *Text Hint* | Specification | ✓ | Stable |
 |             | Lynx Parser   | - |
@@ -41,57 +41,53 @@ Feature Status by Project
 |             | JSUA Lynx     |  |
 | *Line Hint* | Specification | ✓ | Stable |
 |             | Lynx Parser   | - |
-|             | Lynx Docs     | - |  |
+|             | Lynx Docs     | Pending Issue | Missing partial |
 |             | JSUA Lynx     |  |
 | *Label Hint* | Specification | ? | I recall conversations about restricting `label` to text, but I don't recall where we ended up. It's currently documented as text, container, or content. |
 |              | Lynx Parser   |  |
 |              | Lynx Docs     | ? | We have a label partial with a text base hint. |
 |              | JSUA Lynx     |  |
-| *Content Hint* | Specification |  |
-|                | Lynx Parser   |  |
-|                | Lynx Docs     |  |
-|                | JSUA Lynx     |  |
-| *Image Hint* | Specification |  |
-|              | Lynx Parser   |  |
-|              | Lynx Docs     |  |
+| *Image Hint* | Specification | ✓ | Stable |
+|              | Lynx Parser   | - |
+|              | Lynx Docs     | ✓ | Stable |
 |              | JSUA Lynx     |  |
-| *Container Hint* | Specification |  |
-|                  | Lynx Parser   |  |
-|                  | Lynx Docs     |  |
+| *Container Hint* | Specification | Pending Pull Request | Removed `scope`. |
+|                  | Lynx Parser   | - |
+|                  | Lynx Docs     | Pending Issue | Missing partial |
 |                  | JSUA Lynx     |  |
-| *Header Hint* | Specification |  |
-|               | Lynx Parser   |  |
-|               | Lynx Docs     |  |
+| *Header Hint* | Specification | ✓ | Stable |
+|               | Lynx Parser   | - |
+|               | Lynx Docs     | Pending Issues | The header partial has some remaining issues. |
 |               | JSUA Lynx     |  |
-| *Complement Hint* | Specification |  |
-|                   | Lynx Parser   |  |
-|                   | Lynx Docs     |  |
+| *Complement Hint* | Specification | ✓ | Stable |
+|                   | Lynx Parser   | - |
+|                   | Lynx Docs     | ✓ | Stable |
 |                   | JSUA Lynx     |  |
-| *Group Hint* | Specification |  |
-|              | Lynx Parser   |  |
-|              | Lynx Docs     |  |
+| *Group Hint* | Specification | ✓ | Documented |
+|              | Lynx Parser   | - |
+|              | Lynx Docs     | ✓ |
 |              | JSUA Lynx     |  |
-| *List Hint* | Specification |  |
-|             | Lynx Parser   |  |
-|             | Lynx Docs     |  |
+| *List Hint* | Specification | ✓ | Documented |
+|             | Lynx Parser   | - |
+|             | Lynx Docs     | ✓ |
 |             | JSUA Lynx     |  |
-| *Table Hint* | Specification |  |
-|              | Lynx Parser   |  |
-|              | Lynx Docs     |  |
+| *Table Hint* | Specification | ✓ | Documented |
+|              | Lynx Parser   | - |
+|              | Lynx Docs     | ✓ |
 |              | JSUA Lynx     |  |
-| *Card Hint* | Specification |  |
+| *Card Hint* | Specification | ✓ | Documented |
+|             | Lynx Parser   | - |
+|             | Lynx Docs     | ✓ |
+|             | JSUA Lynx     |  |
+| *Form Hint* | Specification | ✓ | Stable |
+|             | Lynx Parser   | - |
+|             | Lynx Docs     | ✓ |
+|             | JSUA Lynx     |  |
+| *Link Hint* | Specification | ✓ | Stable |
 |             | Lynx Parser   |  |
 |             | Lynx Docs     |  |
 |             | JSUA Lynx     |  |
-| *Form Hint* | Specification |  |
-|             | Lynx Parser   |  |
-|             | Lynx Docs     |  |
-|             | JSUA Lynx     |  |
-| *Link Hint* | Specification |  |
-|             | Lynx Parser   |  |
-|             | Lynx Docs     |  |
-|             | JSUA Lynx     |  |
-| *Submit Hint* | Specification |  |
+| *Submit Hint* | Specification | ✓ | Stable |
 |               | Lynx Parser   |  |
 |               | Lynx Docs     |  |
 |               | JSUA Lynx     |  |
