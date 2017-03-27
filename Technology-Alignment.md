@@ -91,43 +91,47 @@ Feature Status by Project
 |               | Lynx Parser   |  |
 |               | Lynx Docs     |  |
 |               | JSUA Lynx     |  |
-| *Children* | Specification |  |
-|            | Lynx Parser   |  |
-|            | Lynx Docs     |  |
+| *Children* | Specification | ✓ | Stable |
+|            | Lynx Parser   | ✓ |
+|            | Lynx Docs     | ✓ |
 |            | JSUA Lynx     |  |
-| *Labeled By* | Specification |  |
-|              | Lynx Parser   |  |
-|              | Lynx Docs     |  |
+| *Labeled By* | Specification | ✓ | Stable |
+|              | Lynx Parser   | - |
+|              | Lynx Docs     | - |
 |              | JSUA Lynx     |  |
-| *Input*    | Specification |  |
-|            | Lynx Parser   |  |
-|            | Lynx Docs     |  |
+| *Input*    | Specification | ✓ | Stable |
+|            | Lynx Parser   | - |
+|            | Lynx Docs     |  | Creating a container input is awkward. |
 |            | JSUA Lynx     |  |
-| *Validation* | Specification |  |
-|              | Lynx Parser   |  |
-|              | Lynx Docs     |  |
+| *Validation* | Specification | ✓ | Stable |
+|              | Lynx Parser   | - |
+|              | Lynx Docs     | - |
 |              | JSUA Lynx     |  |
-| *Validation: Required* | Specification |  |
-|                        | Lynx Parser   |  |
+| *Validation: Required* | Specification | ✓ | Stable |
+|                        | Lynx Parser   | - |
 |                        | Lynx Docs     |  |
 |                        | JSUA Lynx     |  |
-| *Validation: Text*     | Specification |  |
-|                        | Lynx Parser   |  |
+| *Validation: Text*     | Specification | ✓ | Stable |
+|                        | Lynx Parser   | - |
 |                        | Lynx Docs     |  |
 |                        | JSUA Lynx     |  |
-| *Validation: Number*   | Specification |  |
-|                        | Lynx Parser   |  |
+| *Validation: Number*   | Specification | ✓ | Stable |
+|                        | Lynx Parser   | - |
 |                        | Lynx Docs     |  |
 |                        | JSUA Lynx     |  |
-| *Validation: Content*  | Specification |  |
-|                        | Lynx Parser   |  |
+| *Validation: Content*  | Specification | ✓ | Stable |
+|                        | Lynx Parser   | - |
 |                        | Lynx Docs     |  |
 |                        | JSUA Lynx     |  |
-| *Submitter* | Specification |  |
-|             | Lynx Parser   |  |
+| *Submitter* | Specification | ✓ | Stable |
+|             | Lynx Parser   | - |
 |             | Lynx Docs     |  |
 |             | JSUA Lynx     |  |
-| *Data Properties* | Specification |  |
-|                   | Lynx Parser   |  |
-|                   | Lynx Docs     |  |
+| *Data Properties* | Specification | ✓ | Stable |
+|                   | Lynx Parser   | ✓ |
+|                   | Lynx Docs     | Pending Issues | There is currently no way to identify a custom property as a data property. |
 |                   | JSUA Lynx     |  |
+| *Spec Properties* | Specification | ✓ | Stable |
+|             | Lynx Parser   | - |
+|             | Lynx Docs     |  | Qualified spec property names do not work with partial `spec.*` syntax. General testing required. |
+|             | JSUA Lynx     |  |
