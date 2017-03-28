@@ -133,5 +133,13 @@ Feature Status by Project
 |                   | JSUA Lynx     |  |
 | *Spec Properties* | Specification | ✓ | Stable |
 |             | Lynx Parser   | - |
-|             | Lynx Docs     |  | Qualified spec property names do not work with partial `spec.*` syntax. General testing required. |
+|             | Lynx Docs     | Pending Issues | Qualified spec property names do not work with partial `spec.*` syntax. General testing required. |
 |             | JSUA Lynx     |  |
+| *Scope* | Specification | Pending Issue | Need to document the fact that `scope` may be either a realm or a location. |
+|           | Lynx Parser   | Pending Issue | Not Implemented |
+|           | Lynx Docs     | Pending Issue | Not Implemented |
+|           | JSUA Lynx     |  |
+| *Marker* | Specification | Pending Issue | Need to consider removing hint in favor of spec property. Need to document. |
+|           | Lynx Parser   | Pending Issue | Not Implemented |
+|           | Lynx Docs     | Pending Issue | Not Implemented |
+|           | JSUA Lynx     |  |
