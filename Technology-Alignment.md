@@ -4,19 +4,19 @@ Feature Status by Project
 | Feature | Project | Status | Notes |
 | ---     | ---     | ---    | ---   |
 | *Realm* | Specification | ✓ | Stable |
-|         | Lynx Parser   | ✓ | Implemented and unit tested for both inline and media-type parameter. |
+|         | Lynx Parser   | ✓ |  |
 |         | Lynx Docs     | Pending Issue | Realm works well for folder-derived realms. I'm not sure how it's supposed to work for absolute realms or attempts to override the default. In any event, it requires documentation. |
 |         | JSUA Lynx     |  |
 | *Base URI* | Specification | ✓ | Stable |
-|            | Lynx Parser   | ✓ | Implemented and unit tested for both inline and media-type parameter. |
+|            | Lynx Parser   | ✓ |  |
 |            | Lynx Docs     | Pending Issue | Base is included in the value when expanding a document-level value. |
 |            | JSUA Lynx     |  |
 | *Focus* | Specification | ✓ | Documented |
-|         | Lynx Parser   | Pending Issue | Not Implemented |
+|         | Lynx Parser   | ✓ |  |
 |         | Lynx Docs     | Pending Issue | Not Implemented |
 |         | JSUA Lynx     |  |  |
-| *Context* | Specification | Pending Issue | Not Documented |
-|           | Lynx Parser   | Pending Issue | Not Implemented |
+| *Context* | Specification | ✓ | Documented |
+|           | Lynx Parser   | ✓ | Implemented and Unit Tested |
 |           | Lynx Docs     | Pending Issue | Not Implemented |
 |           | JSUA Lynx     |  |
 | *Visibility* | Specification | ✓ | Stable |
