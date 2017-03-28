@@ -51,7 +51,7 @@ Feature Status by Project
 |              | Lynx Parser   | - |
 |              | Lynx Docs     | ✓ | Stable |
 |              | JSUA Lynx     |  |
-| *Container Hint* | Specification | Pending Pull Request | Removed `scope`. |
+| *Container Hint* | Specification | ✓ | Stable |
 |                  | Lynx Parser   | - |
 |                  | Lynx Docs     | Pending Issue | Missing partial |
 |                  | JSUA Lynx     |  |
