@@ -3,40 +3,40 @@ Feature Status by Project
 
 | Feature           | Project     | Documented  | Implemented | Tested      | Notes |
 | ---               | ---         | ---         | ---         | ---         | ---   |
-| `realm`           | Spec        | ✓           |  -          |             |       |
-|                   | Lynx Parser | ✓           |             |             |       |
-|                   | Lynx Docs   |             |             |             | Realm works well for folder-derived realms. I'm not sure how it's supposed to work for absolute realms or attempts to override the default. In any event, it requires documentation. |
+| `realm`           | Spec        | ✓           | -           | -           |       |
+|                   | Lynx Parser | ✓           | ✓           | ✓           |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓           | We may still need some documentation on setting `realm` in .meta files. |
 |                   | JSUA Lynx   |             |             |             |       |
-| `base`            | Spec        | ✓           |  -          |             |       |
-|                   | Lynx Parser | ✓           |             |             |       |
-|                   | Lynx Docs   |             |             |             | Base is included in the value when expanding a document-level value. |
+| `base`            | Spec        | ✓           | -           | -           |       |
+|                   | Lynx Parser | ✓           | ✓           | ✓           |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓           |       |
 |                   | JSUA Lynx   |             |             |             |       |
-| `focus`           | Spec        | ✓           |             |             |       |
-|                   | Lynx Parser | ✓           |             |             |       |
-|                   | Lynx Docs   |             |             |             |       |
+| `focus`           | Spec        | ✓           | -           | -           |       |
+|                   | Lynx Parser | ✓           | ✓           | ✓           |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓           |       |
 |                   | JSUA Lynx   |             |             |             |       |
-| `context`         | Spec        | ✓           |             |             |       |
-|                   | Lynx Parser | ✓           |             |             |       |
-|                   | Lynx Docs   |             |             |             |       |
+| `context`         | Spec        | ✓           | -           | -           |       |
+|                   | Lynx Parser | ✓           | ✓           | ✓           |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓           |       |
 |                   | JSUA Lynx   |             |             |             |       |
-| `visibility`      | Spec        | ✓           |             |             |       |
-|                   | Lynx Parser | -           |             |             |       |
-|                   | Lynx Docs   | -           |             |             |       |
+| `visibility`      | Spec        | ✓           | -           | -           |       |
+|                   | Lynx Parser | -           | -           | -           |       |
+|                   | Lynx Docs   | -           | -           | -           |       |
 |                   | JSUA Lynx   |             |             |             |       |
-| `name`            | Spec        | ✓           |             |             |       |
-|                   | Lynx Parser | -           |             |             |       |
-|                   | Lynx Docs   | -           |             |             |       |
+| `name`            | Spec        | ✓           | -           | -           |       |
+|                   | Lynx Parser | -           | -           | _           |       |
+|                   | Lynx Docs   | -           | _           | _           |       |
 |                   | JSUA Lynx   |             |             |             |       |
-| `hints`           | Spec        | ✓           |             |             |       |
-|                   | Lynx Parser | -           |             |             |       |
-|                   | Lynx Docs   | -           |             |             |       |
+| `hints`           | Spec        | ✓           | _           | _           |       |
+|                   | Lynx Parser | -           | -           | -           |       |
+|                   | Lynx Docs   | -           | -           | -           |       |
 |                   | JSUA Lynx   |             |             |             |       |
-|  `content`        | Spec        | ✓           |             |             |       |
-|                   | Lynx Parser | -           |             |             |       |
-|                   | Lynx Docs   |             |             |             |       |
+|  `content`        | Spec        | ✓           | -           | -           |       |
+|                   | Lynx Parser | -           | -           | -           |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓           |       |
 |                   | JSUA Lynx   |             |             |             |       |
-|  `text`           | Spec        | ✓           |             |             |       |
-|                   | Lynx Parser | -           |             |             |       |
+|  `text`           | Spec        | ✓           | -           | -           |       |
+|                   | Lynx Parser | -           | -           | -           |       |
 |                   | Lynx Docs   |             |             |             |       |
 |                   | JSUA Lynx   |             |             |             |       |
 |  `line`           | Spec        | ✓           |             |             |       |
@@ -55,9 +55,9 @@ Feature Status by Project
 |                   | Lynx Parser |             |             |             |       |
 |                   | Lynx Docs   |             |             |             |       |
 |                   | JSUA Lynx   |             |             |             |       |
-|  `header`         | Spec        | ✓           |             |             |       |
-|                   | Lynx Parser |             |             |             |       |
-|                   | Lynx Docs   |             |             |             |       |
+|  `header`         | Spec        | ✓           | -           | -           |       |
+|                   | Lynx Parser | -           | -           | -           |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓           |       |
 |                   | JSUA Lynx   |             |             |             |       |
 |  `complement`     | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser | -           |             |             |       |
