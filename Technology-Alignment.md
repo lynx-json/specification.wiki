@@ -51,7 +51,15 @@ Feature Status by Project
 |                   | Lynx Parser | -           |             |             |       |
 |                   | Lynx Docs   | ✓           |             |             |       |
 |                   | JSUA Lynx   |             |             |             |       |
+|  `emblem`/`symbol`| Spec        |             |             |             |       |
+|                   | Lynx Parser |             |             |             |       |
+|                   | Lynx Docs   |             |             |             |       |
+|                   | JSUA Lynx   |             |             |             |       |
 |  `container`      | Spec        | ✓           |             |             |       |
+|                   | Lynx Parser |             |             |             |       |
+|                   | Lynx Docs   |             |             |             |       |
+|                   | JSUA Lynx   |             |             |             |       |
+|  `section`        | Spec        |             |             |             |       |
 |                   | Lynx Parser |             |             |             |       |
 |                   | Lynx Docs   |             |             |             |       |
 |                   | JSUA Lynx   |             |             |             |       |
