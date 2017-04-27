@@ -21,15 +21,15 @@ Feature Status by Project
 |                   | JSUA Lynx   |             |             |             |       |
 | `visibility`      | Spec        | ✓           | -           | -           |       |
 |                   | Lynx Parser | -           | -           | -           |       |
-|                   | Lynx Docs   | -           | ✓           | ✓           |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓           |       |
 |                   | JSUA Lynx   |             |             |             |       |
 | `name`            | Spec        | ✓           | -           | -           |       |
 |                   | Lynx Parser | -           | -           | _           |       |
-|                   | Lynx Docs   | -           | ✓           | ✓           |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓           |       |
 |                   | JSUA Lynx   |             |             |             |       |
 | `hints`           | Spec        | ✓           | _           | _           |       |
 |                   | Lynx Parser | -           | -           | -           |       |
-|                   | Lynx Docs   | -           | ✓           | ✓           |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓           |       |
 |                   | JSUA Lynx   |             |             |             |       |
 |  `content`        | Spec        | ✓           | -           | -           |       |
 |                   | Lynx Parser | -           | -           | -           |       |
@@ -105,19 +105,19 @@ Feature Status by Project
 |                   | JSUA Lynx   |             |             |             |       |
 | `labeledBy`       | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser | -           |             |             |       |
-|                   | Lynx Docs   | -           | ✓           | ✓          |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓          |       |
 |                   | JSUA Lynx   |             |             |             |       |
 | `input`           | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser | -           |             |             |       |
-|                   | Lynx Docs   |             | ✓           | ✓          |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓          |       |
 |                   | JSUA Lynx   |             |             |             |       |
 | `validation`      | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser | -           |             |             |       |
-|                   | Lynx Docs   | -           | ✓           | ✓           |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓           |       |
 |                   | JSUA Lynx   |             |             |             |       |
 |  `required`       | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser | -           |             |             |       |
-|                   | Lynx Docs   |             | ✓           | ✓           |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓           |       |
 |                   | JSUA Lynx   |             |             |             |       |
 |  `text`           | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser | -           |             |             |       |
