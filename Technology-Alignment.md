@@ -37,15 +37,15 @@ Feature Status by Project
 |                   | JSUA Lynx   |             |             |             |       |
 |  `text`           | Spec        | ✓           | -           | -           |       |
 |                   | Lynx Parser | -           | -           | -           |       |
-|                   | Lynx Docs   |             | ✓           | ✓          |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓          |       |
 |                   | JSUA Lynx   |             |             |             |       |
 |  `line`           | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser |             |             |             |       |
-|                   | Lynx Docs   |             | ✓           | ✓           |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓           |       |
 |                   | JSUA Lynx   |             |             |             |       |
 |  `label`          | Spec        |             |             |             | I recall conversations about restricting `label` to text, but I don't recall where we ended up. It's currently documented as text, container, or content. |
 |                   | Lynx Parser |             |             |             |       |
-|                   | Lynx Docs   |             | ✓           | ✓          |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓          |       |
 |                   | JSUA Lynx   |             |             |             |       |
 |  `image`          | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser | -           |             |             |       |
@@ -57,7 +57,7 @@ Feature Status by Project
 |                   | JSUA Lynx   |             |             |             |       |
 |  `container`      | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser |             |             |             |       |
-|                   | Lynx Docs   |             | ✓           | ✓          |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓          |       |
 |                   | JSUA Lynx   |             |             |             |       |
 |  `section`        | Spec        |             |             |             |       |
 |                   | Lynx Parser |             |             |             |       |
