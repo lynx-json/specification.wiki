@@ -121,11 +121,11 @@ Feature Status by Project
 |                   | JSUA Lynx   |             |             |             |       |
 |  `text`           | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser | -           |             |             |       |
-|                   | Lynx Docs   |             | ✓           | ✓          |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓          |       |
 |                   | JSUA Lynx   |             |             |             |       |
 |  `number`         | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser | -           |             |             |       |
-|                   | Lynx Docs   |             | ✓           | ✓          |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓          |       |
 |                   | JSUA Lynx   |             |             |             |       |
 |  `content`        | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser | -           |             |             |       |
