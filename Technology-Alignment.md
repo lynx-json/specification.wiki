@@ -141,7 +141,7 @@ Feature Status by Project
 |                   | JSUA Lynx   |             |             |             |       |
 | spec extensions   | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser | -           |             |             |       |
-|                   | Lynx Docs   |             | ✓          | ✓            | 
+|                   | Lynx Docs   | ✓           | ✓          | ✓            | 
 |                   | JSUA Lynx   |             |             |             |       |
 | `scope`           | Spec        |             |             |             | Need to document the fact that `scope` may be either a realm or a location. |
 |                   | Lynx Parser |             |             |             |       |
