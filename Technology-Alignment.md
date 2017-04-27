@@ -93,11 +93,11 @@ Feature Status by Project
 |                   | JSUA Lynx   |             |             |             |       |
 |  `link`           | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser |             |             |             |       |
-|                   | Lynx Docs   |             | ✓           | ✓          |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓          |       |
 |                   | JSUA Lynx   |             |             |             |       |
 |  `submit`         | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser |             |             |             |       |
-|                   | Lynx Docs   |             | ✓           | ✓          |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓          |       |
 |                   | JSUA Lynx   |             |             |             |       |
 | `children`        | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser | ✓           |             |             |       |
