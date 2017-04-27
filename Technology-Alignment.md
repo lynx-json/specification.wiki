@@ -128,12 +128,12 @@ Feature Status by Project
 |                   | Lynx Docs   | ✓           | ✓           | ✓          |       |
 |                   | JSUA Lynx   |             |             |             |       |
 |  `content`        | Spec        | ✓           |             |             |       |
-|                   | Lynx Parser | -           |             |             |       |
-|                   | Lynx Docs   |             | ✓           | ✓          |       |
+|                   | Lynx Parser |            |             |             |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓          |       |
 |                   | JSUA Lynx   |             |             |             |       |
 | `submitter`       | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser | -           |             |             |       |
-|                   | Lynx Docs   |             | ✓           | ✓          |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓          |       |
 |                   | JSUA Lynx   |             |             |             |       |
 | data properties   | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser | ✓           |             |             |       |
