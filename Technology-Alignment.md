@@ -137,7 +137,7 @@ Feature Status by Project
 |                   | JSUA Lynx   |             |             |             |       |
 | data properties   | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser | ✓           |             |             |       |
-|                   | Lynx Docs   |             | ✓           | ✓           |       |
+|                   | Lynx Docs   | ✓           | ✓           | ✓           |       |
 |                   | JSUA Lynx   |             |             |             |       |
 | spec extensions   | Spec        | ✓           |             |             |       |
 |                   | Lynx Parser | -           |             |             |       |
