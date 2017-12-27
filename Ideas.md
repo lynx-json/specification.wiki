@@ -3,3 +3,4 @@
 - consider adding a property to validation constraint objects to allow the server to express whether the validation constraint should be evaluated on `input` or on `change`
 - consider adding a property to validation constraint objects and validation constraint set objects to allow the server to express a URL for a remote validator where the UA can retrieve an updated validation constraint state value for an input, container, or form.
 - [Content-Set Hint](./Content-Set)
+- [Set Hint](./Set)
