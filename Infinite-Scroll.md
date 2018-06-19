@@ -3,8 +3,8 @@
 ## Design Goals
 
 - Should allow truly infinite scroll in both directions.
-- Should allow the UA to avoid memory issues without sacrificing usability. See [this](https://dannysu.com/2012/07/07/infinite-scroll-memory-optimization/) and [this](https://engineering.linkedin.com/linkedin-ipad-5-techniques-smooth-infinite-scrolling-html5)
-- Should support deep linking.
+- Should allow the UA to avoid memory issues without sacrificing usability. See [this](https://dannysu.com/2012/07/07/infinite-scroll-memory-optimization/) and [this](https://engineering.linkedin.com/linkedin-ipad-5-techniques-smooth-infinite-scrolling-html5).
+- Should support deep linking, with links directly to fragments in any document.
 - Should avoid out of context attachment. If I want more content, but by the time it returns my context has changed (the origin of the transition is no longer the bottom document in the subwindow, for example), attaching the new content after the new context would be a bad experience.
 - Should return to current scroll position (or at least to the currently viewed document) on back/forward navigation.
 - Should provide the user a visual indicator of more content on the way.
