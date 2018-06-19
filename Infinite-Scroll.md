@@ -11,7 +11,7 @@
 
 ## Design Options
 
-### Option 1
+### Option 1: `attach` metadata on content object
 
 My first thought was to add an `attach` data property to content objects to describe how content should be attached:
 
@@ -23,15 +23,68 @@ content>:
   attach: after
 ```
 
-But this violates the first design goal above. What if I want to attach some content after the current document but other content before the current document?
+But this violates the first design goal above. What if I want to attach some content after the origin but other content before the origin?
 
-### Option 2
+### Option 2: `attach` metadata on both origin and target
 
 Both the link and the resolved content have `attach=after` property.
 
- (Does this really help? I still need to know that this content needs to be attached below whatever came before, so I should just go ahead and put it on the resolved content.)
-- Just the link has an `attach=before|after` property. This seems nice until you realize that the server could respond with anything, and that content may not be appropriate for attachment in that position.
-- Both the link and the resolved content have `attach=before|after`. The target can be attached in that manner only if it shares the origin's `attach` value. This has the cost of perhaps unnecessary coupling between origin and target. What if my document can be attached either before or after another document (as would seem likely in an infinite scroll in both directions)?
-- The link has `attach=before|after` and the resolved content has an `attach=any` (or something better) to indicate that the origin is in charge. This has the advantage of allowing the content to break out when necessary but puts the origin unambiguously in charge of where to put the content.
+Origin:
 
+```YAML
+link>:
+  href: http://example.com/search-results/?page=2
+  attach: after
+```
 
+Target:
+
+```YAML
+attach: after
+">list":
+  - ">text": Item 10
+  - ">text": Item 11
+```
+
+Both the origin and the target have `attach=before|after`. The target can be attached in that manner only if it shares the origin's `attach` value. This has the cost of unnecessary coupling between origin and target. What if my document can be attached either before or after another document (as would seem likely in an infinite scroll in both directions)? It would seem better to leave that decision up to the origin link.
+
+### Option 3: `attach` metadata on the origin only
+
+Origin:
+
+```YAML
+link>:
+  href: http://example.com/search-results/?page=2
+  attach: after
+```
+
+Target:
+
+```YAML
+">list":
+  - ">text": Item 10
+  - ">text": Item 11
+```
+
+This seems nice until you realize that the server could respond with anything -- and that some content (full-page error messages, for example) may not be appropriate for attachment in that position.
+
+### Option 4: `attach` metadata on both origin and target, take 2
+
+Origin:
+
+```YAML
+link>:
+  href: http://example.com/search-results/?page=2
+  attach: after
+```
+
+Target:
+
+```YAML
+attach: any
+">list":
+  - ">text": Item 10
+  - ">text": Item 11
+```
+
+- The origin has `attach=before|after` and the target has an `attach=any` (or something better) to indicate that the origin is in charge. This has the advantage of allowing the target to break out when necessary but puts the origin fully in charge of where to put the appropriate content.
