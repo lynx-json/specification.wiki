@@ -15,7 +15,7 @@
 
 My first thought was to add an `attach` data property to content objects to describe how content should be attached:
 
-> Using lynx-docs notation for brevity.
+> "Origin" refers to the link or submit that initiated the transition. "Target" refers to the targeted content of the link or submit.
 
 ```YAML
 content>:
