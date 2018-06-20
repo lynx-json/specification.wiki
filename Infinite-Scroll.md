@@ -87,4 +87,34 @@ attach: any
   - ">text": Item 11
 ```
 
-- The origin has `attach=before|after` and the target has an `attach=any` (or something better) to indicate that the origin is in charge. This has the advantage of allowing the target to break out when necessary but puts the origin fully in charge of where to put the appropriate content.
+The origin has `attach=before|after` and the target has an `attach=any` to indicate that the origin is in charge. This has the advantage of allowing the target to break out when necessary but puts the origin fully in charge of where to put the appropriate content.
+
+## Use Cases
+
+> These rely on the Option 4 design above.
+
+### Infinite Scroll
+
+```yaml
+">list":
+  - ">link":
+      spec.visibility: hidden
+      attach: before
+      follow: display
+      href: '../page-1/
+  - ">text": Item 11
+  - ">text": Item 12
+  - ">text": Item 13
+  - ">text": Item 14
+  - ">text": Item 15
+  - ">text": Item 16
+  - ">text": Item 17
+  - ">text": Item 18
+  - ">text": Item 19
+  - ">text": Item 20
+  - ">link":
+    spec.visibility: hidden
+    attach: after
+    follow: display
+    href: '../page-1/
+```
