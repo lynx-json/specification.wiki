@@ -121,6 +121,7 @@ The origin has `attach=before|after` and the target has an `attach=any` to indic
 
 ### Chat
 
+```yaml
 ">list":
   - ">link":
       spec.visibility: hidden
