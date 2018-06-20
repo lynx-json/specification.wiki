@@ -118,3 +118,16 @@ The origin has `attach=before|after` and the target has an `attach=any` to indic
       follow: display
       href: "../page-3/"
 ```
+
+### Chat
+
+">list":
+  - ">link":
+      spec.visibility: hidden
+      attach: before
+      follow: 0 # This is not intended to be the real implementation of the polling necessary to complete this.
+      href: "../new-messages/?since=message3"
+  - ">text": Message 3
+  - ">text": Message 2
+  - ">text": Message 1
+```
