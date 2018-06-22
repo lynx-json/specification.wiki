@@ -157,3 +157,30 @@ The best fallback to infinite scroll is just a set of separate documents with li
       href: ../page-three/
 ```
 
+We could solve this problem with custom attachment based on a simple hint:
+
+```yaml
+">list":
+  spec.hints: [ http://example.com/infinite-scroll-container, list, container ]
+  value:
+    - ">link":
+        spec.hints: [ http://example.com/infinite-scroll-control, link ]
+        place: before
+        href: ../page-one/
+    - ">text": 11
+    - ">text": 12
+    - ">text": 13
+    - ">text": 14
+    - ">text": 15
+    - ">text": 16
+    - ">text": 17
+    - ">text": 18
+    - ">text": 19
+    - ">text": 20
+    - ">link":
+        spec.hints: [ http://example.com/infinite-scroll-control, link ]
+        place: after
+        href: ../page-three/
+```
+
+I'll work on a proof of concept with this approach.
