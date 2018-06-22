@@ -135,24 +135,25 @@ The origin has `attach=before|after` and the target has an `attach=any` to indic
 
 ## Further Thoughts
 
-A limitation of the ideas sketched out above is that the resulting scroll container lacks container semantics. Since we're just stacking documents in a `content` object, the stack of documents can't be a `table`, `list`, `group`, etc. This is an attempt to evolve toward a better solution.
+A limitation of the ideas sketched out above is that the resulting scroll container lacks container semantics. Since we're just stacking documents in a `content` object, the stack of documents can't be a `table`, `list`, `group`, etc.
+
+The best fallback to infinite scroll is just a set of separate documents with links to each other:
 
 ```yaml
 ">list":
-  - ">content":
-      type: application/lynx+json 
-      data>fake-container:
-        - ">text": One
-        - ">text": Two
-  - ">text": Three
-  - ">text": Four
-  - ">content":
-      type: application/lynx+json 
-      data>fake-container:
-        - ">text": Five
-        - ">text": Six     
+  - ">link":
+      href: ../page-one/
+  - ">text": 11
+  - ">text": 12
+  - ">text": 13
+  - ">text": 14
+  - ">text": 15
+  - ">text": 16
+  - ">text": 17
+  - ">text": 18
+  - ">text": 19
+  - ">text": 20
+  - ">link":
+      href: ../page-three/
 ```
 
-I'm trying to find a path from the above to a list with six items.
-
-> To be continued...
